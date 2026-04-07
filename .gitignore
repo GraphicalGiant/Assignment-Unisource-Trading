@@ -1,0 +1,11 @@
+# Environment / secrets
+currency/.env
+
+# Generated output (recreated on each run)
+currency/reports/
+currency/logs/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
